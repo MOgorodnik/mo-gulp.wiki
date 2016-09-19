@@ -9,9 +9,9 @@
 2. **обязательно отредактируйте файлы** `.bashrc` и `.bash_profile`(C:\Users\UserNameFolder)
 3. `alias pro='cd /e/projects/'` тут пропишите путь к папке с вашими проектами/приложениями
 
-### .bashrc
+### [.bashrc](https://github.com/MOgorodnik/mo-gulp/wiki/%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B-.bashrc-%D0%B8-.bash_profile)
 В файле `.bashrc` прописана основная функция исполняющая большинство работы
-### .bash_profile
+### [.bash_profile](https://github.com/MOgorodnik/mo-gulp/wiki/%D0%A4%D0%B0%D0%B9%D0%BB%D1%8B-.bashrc-%D0%B8-.bash_profile)
 Необходим если возникает сообщение об ошибке связанной с .bashrc
 ### Описание работы
 Для запуска достаточно набрать в консоли `newapp `, при этом не важно в какой директории вы находитесь.
